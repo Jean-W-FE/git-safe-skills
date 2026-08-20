@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git Push Safe"
+  short_description: "Review, commit, and push Git changes with safety checks."
+  default_prompt: "Use $git-push-safe to safely review, commit, and push my Git changes."

@@ -1,0 +1,44 @@
+{
+  "name": "git-safe-skills",
+  "version": "0.2.1",
+  "description": "Safe Git pull and push workflows for AI agents and non-programmers.",
+  "license": "MIT",
+  "author": "Jean <Jean-W-FE>",
+  "type": "commonjs",
+  "bin": {
+    "git-safe-install": "scripts/git-safe-install.sh",
+    "git-pull-safe": "skills/git-pull-safe/scripts/git-pull-safe.sh",
+    "git-push-safe": "skills/git-push-safe/scripts/git-push-safe.sh"
+  },
+  "files": [
+    "agent-instructions",
+    "scripts",
+    "skills",
+    "README.md",
+    "articles"
+  ],
+  "scripts": {
+    "test": "bash tests/smoke.sh"
+  },
+  "keywords": [
+    "codex",
+    "claude",
+    "cursor",
+    "opencode",
+    "workbuddy",
+    "agent",
+    "skill",
+    "git",
+    "pull",
+    "push",
+    "workflow"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jean-W-FE/git-safe-skills.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Jean-W-FE/git-safe-skills/issues"
+  },
+  "homepage": "https://github.com/Jean-W-FE/git-safe-skills#readme"
+}
