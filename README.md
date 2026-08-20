@@ -78,6 +78,24 @@ git-safe-install generic --project .
 
 你可以直接跟 AI Agent 说人话。
 
+也可以像 Skill 一样用 `$SkillName` 触发。
+
+Codex 原生 Skill：
+
+```text
+$git-pull-safe
+$git-push-safe
+```
+
+中文短触发词：
+
+```text
+$拉取
+$提交
+```
+
+说明：Codex 这类支持原生 Skill 索引的 Agent，可能会显示类似「安全拉取代码 Skill」的自动补全卡片。Cursor、Claude Code、opencode、WorkBuddy 等工具通常不会保证显示同款 UI，但安装后会通过规则识别这些 `$` 触发词。
+
 更新代码：
 
 ```text

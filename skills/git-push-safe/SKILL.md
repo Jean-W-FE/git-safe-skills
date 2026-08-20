@@ -1,11 +1,13 @@
 ---
 name: git-push-safe
-description: Safely review, commit, and push local Git changes for one repository or a folder of Git repositories. Use when the user asks to save changes, commit, push, publish code, upload changes to GitHub, or handle Git safely without knowing Git commands.
+description: Safely review, commit, and push local Git changes for one repository or a folder of Git repositories. Use when the user invokes $git-push-safe, $git-push, $safe-push, $提交, $安全提交, $发布, asks to save changes, commit, push, publish code, upload changes to GitHub, or handle Git safely without knowing Git commands.
 ---
 
 # Git Push Safe
 
 Use `scripts/git-push-safe.sh` to review, commit, and push changes with guardrails.
+
+Trigger aliases: `$git-push-safe`, `$git-push`, `$safe-push`, `$提交`, `$安全提交`, `$发布`.
 
 ## Workflow
 

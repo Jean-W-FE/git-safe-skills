@@ -1,4 +1,4 @@
 interface:
-  display_name: "Git Pull Safe"
-  short_description: "Safely sync Git repositories without overwriting local work."
-  default_prompt: "Use $git-pull-safe to safely pull the latest remote changes for this Git repo or workspace."
+  display_name: "安全拉取代码 Skill"
+  short_description: "安全拉取 git 最新代码（$git-pull-safe / $拉取）"
+  default_prompt: "Use $git-pull-safe or $拉取 to safely pull the latest remote changes for this Git repo or workspace."

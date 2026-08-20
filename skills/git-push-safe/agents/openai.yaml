@@ -1,4 +1,4 @@
 interface:
-  display_name: "Git Push Safe"
-  short_description: "Review, commit, and push Git changes with safety checks."
-  default_prompt: "Use $git-push-safe to safely review, commit, and push my Git changes."
+  display_name: "安全提交代码 Skill"
+  short_description: "安全提交并推送 git 改动（$git-push-safe / $提交）"
+  default_prompt: "Use $git-push-safe or $提交 to safely review, commit, and push my Git changes."

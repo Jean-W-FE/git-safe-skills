@@ -1,11 +1,13 @@
 ---
 name: git-pull-safe
-description: Safely pull latest remote changes for one Git repository or a folder of Git repositories. Use when the user asks to sync, pull latest code, update a repo, update all local repos, or recover from being behind remote, especially for users who are not comfortable with Git.
+description: Safely pull latest remote changes for one Git repository or a folder of Git repositories. Use when the user invokes $git-pull-safe, $git-pull, $safe-pull, $拉取, $安全拉取, $同步, asks to sync, pull latest code, update a repo, update all local repos, or recover from being behind remote, especially for users who are not comfortable with Git.
 ---
 
 # Git Pull Safe
 
 Use `scripts/git-pull-safe.sh` to inspect and pull repositories without overwriting local work.
+
+Trigger aliases: `$git-pull-safe`, `$git-pull`, `$safe-pull`, `$拉取`, `$安全拉取`, `$同步`.
 
 ## Workflow
 

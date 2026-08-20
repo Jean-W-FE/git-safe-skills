@@ -1,6 +1,6 @@
 {
   "name": "git-safe-skills",
-  "version": "0.2.1",
+  "version": "0.2.3",
   "description": "Safe Git pull and push workflows for AI agents and non-programmers.",
   "license": "MIT",
   "author": "Jean <Jean-W-FE>",
@@ -15,7 +15,7 @@
     "scripts",
     "skills",
     "README.md",
-    "articles"
+    "articles/promo.md"
   ],
   "scripts": {
     "test": "bash tests/smoke.sh"

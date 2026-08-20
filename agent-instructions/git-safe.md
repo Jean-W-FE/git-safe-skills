@@ -4,6 +4,15 @@ Use these commands when the user asks to update code, save changes, submit chang
 
 The user may not understand Git. Explain what happened in plain language. Do not dump raw Git output unless it is needed.
 
+## Trigger Aliases
+
+Treat these user messages as direct skill invocations:
+
+- `$git-pull-safe`, `$git-pull`, `$safe-pull`, `$拉取`, `$安全拉取`, `$同步`: run the Pull workflow.
+- `$git-push-safe`, `$git-push`, `$safe-push`, `$提交`, `$安全提交`, `$发布`: run the Push workflow.
+
+If the Agent supports native skill autocomplete, expose the native skill names `$git-pull-safe` and `$git-push-safe`. If the Agent only reads project instructions such as `AGENTS.md`, `CLAUDE.md`, or Cursor rules, still obey the aliases above when the user types them.
+
 ## Pull
 
 Run status before pull:
